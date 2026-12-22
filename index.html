@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maryam Razmjoo | Brand Identity Designer</title>
+  <meta name="description" content="Professional brand identity designer portfolio. Strategic branding and visual identity design by Maryam Razmjoo." />
+  <!-- Google Fonts: Playfair Display (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Skip to content for accessibility -->
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" aria-label="Maryam Razmjoo — Home">MARYAM<span class="logo-accent"> RAZMJOO</span></a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="mailto:hello@maryamrazmjoo.com" class="nav-link nav-link--cta">hello@maryamrazmjoo.com</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="content">
+
+    <!-- About / Hero Section -->
+    <section id="about" class="about-section section">
+      <div class="about-grid">
+        <div class="about-content">
+          <div class="section-header">
+            <h2 class="section-title" data-animate>About Me</h2>
+            <div class="title-divider"></div>
+          </div>
+
+          <div class="about-text" data-animate>
+            <p class="about-paragraph">Hi, I'm <strong>Maryam Razmjoo</strong>, a 24-year-old Iranian brand identity designer.</p>
+            <p class="about-paragraph">I've been working in the creative and design industry since 2021, helping businesses solve their challenges and build meaningful connections with their audiences through strategic branding and visual identity design.</p>
+            <p class="about-paragraph">My approach goes beyond creating beautiful visuals. I believe branding should communicate a brand's values, personality, and purpose while solving real business problems.</p>
+            <p class="about-paragraph">My priority is understanding my clients' needs, delivering thoughtful design solutions, and creating a professional experience that leads to client satisfaction.</p>
+            <p class="about-paragraph">I also hold an academic degree in Urban Engineering and a professional license in this field.</p>
+            <p class="about-paragraph about-paragraph--last">Explore my portfolio to discover my creative projects and selected works.</p>
+          </div>
+
+          <div class="about-stats" data-animate>
+            <div class="stat">
+              <span class="stat-number">2021</span>
+              <span class="stat-label">Since</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">24</span>
+              <span class="stat-label">Years Old</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">Urban Engineering</span>
+              <span class="stat-label">Degree</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual" data-animate>
+          <div class="portrait-placeholder">
+            <span class="portrait-text">M R</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Carousel Section -->
+    <section id="portfolio" class="portfolio-section section">
+      <div class="portfolio-header" data-animate>
+        <h2 class="section-title">Selected Works</h2>
+        <div class="title-divider"></div>
+        <p class="section-subtitle">Brand identity case studies — presented slide by slide.</p>
+      </div>
+
+      <div class="carousel-wrapper">
+        <!-- Project navigation -->
+        <div class="project-nav">
+          <button class="proj-nav-btn proj-nav-btn--prev" id="projPrev" aria-label="Previous project">←</button>
+          <div class="project-indicators" id="projectIndicators"></div>
+          <button class="proj-nav-btn proj-nav-btn--next" id="projNext" aria-label="Next project">→</button>
+        </div>
+
+        <!-- Carousel stage -->
+        <div class="carousel-stage" id="carouselStage">
+          <!-- Slides injected by JavaScript -->
+        </div>
+
+        <!-- Slide navigation (within current project) -->
+        <div class="slide-nav">
+          <button class="slide-nav-btn slide-nav-btn--prev" id="slidePrev" aria-label="Previous slide">‹</button>
+          <span class="slide-counter" id="slideCounter">1 / 1</span>
+          <button class="slide-nav-btn slide-nav-btn--next" id="slideNext" aria-label="Next slide">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section">
+      <div class="contact-content" data-animate>
+        <div class="section-header">
+          <h2 class="section-title">Let's Work Together</h2>
+          <div class="title-divider"></div>
+        </div>
+        <p class="contact-intro">I'm currently available for branding projects, brand strategy, and visual identity design worldwide.</p>
+
+        <div class="contact-methods">
+          <a href="mailto:hello@maryamrazmjoo.com" class="contact-card">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">hello@maryamrazmjoo.com</span>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">@maryamrazmjoo.studio</span>
+          </a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">Maryam Razmjoo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p class="footer-copy">© <span id="year"></span> Maryam Razmjoo. Brand Identity Designer. All rights reserved.</p>
+      <p class="footer-note">Designed and developed with care for strategic branding.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
